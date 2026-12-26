@@ -1,3 +1,73 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Hunyuan3D-1: Text to 3D and Image to 3D Model Generator by Tencent
+
+**Tencent's Hunyuan3D-1.0 makes textured 3D meshes from a text or a picture. SECourses installers add a Gradio app that saves GLB and OBJ files on Windows and cloud GPUs.**
+
+<a href="https://www.patreon.com/posts/115412205"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Hunyuan3D-1 1-Click Installers: Text to 3D &amp; Image to 3D Generation"></a>
+<a href="https://furkangozukara.com/apps/hunyuan3d-1-1-click-installers-text-to-3d-image-to-3d-generation/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=EhU7Jil9WAk"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Hunyuan3D-1 1-Click Installers: Text to 3D & Image to 3D Generation](https://www.patreon.com/posts/115412205)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [Tencent-Hunyuan/Hunyuan3D-1](https://github.com/Tencent-Hunyuan/Hunyuan3D-1)
+
+Hunyuan3D-1.0 is Tencent's framework for 3D generation. It first draws the object from several sides and then builds a mesh from those views.
+
+The SECourses installer sets up the Tencent project with an improved Gradio app: text to 3D, image to 3D, texture mapping and GIF previews. It was last updated in December 2024. For new 3D work we recommend our TRELLIS 2 app, linked below.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=EhU7Jil9WAk"><img src="https://img.youtube.com/vi/EhU7Jil9WAk/maxresdefault.jpg" width="100%" alt="Image to 3D Made Easy: TRELLIS Step by Step With One-Click Install and Batch Processing"></a><br><a href="https://www.youtube.com/watch?v=EhU7Jil9WAk"><b>Image to 3D Made Easy: TRELLIS Step by Step With One-Click Install and Batch Processing</b></a><br><a href="https://furkangozukara.com/videos/step-by-step-trellis-tutorial-to-generate-amazing-high-quality-3d/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=HjbD20B2C1g"><img src="https://img.youtube.com/vi/HjbD20B2C1g/maxresdefault.jpg" width="100%" alt="Hi3DGen: Turn One Image Into a Detailed 3D Mesh - Full Tutorial With a One-Click App"></a><br><a href="https://www.youtube.com/watch?v=HjbD20B2C1g"><b>Hi3DGen: Turn One Image Into a Detailed 3D Mesh - Full Tutorial With a One-Click App</b></a><br><a href="https://furkangozukara.com/videos/hi3dgen-full-tutorial-with-ultra-advanced-app-to-generate-the-very/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Hunyuan3D-1 1-Click Installers: Text to 3D & Image to 3D Generation](https://furkangozukara.com/apps/hunyuan3d-1-1-click-installers-text-to-3d-image-to-3d-generation/): Hunyuan3D-1 by Tencent was a SOTA model for text to 3D and image to 3D; these scripts install it and save GLB and OBJ meshes with textures.
+- [Image to 3D Model with Local AI: Pixal3D vs TRELLIS.2 Tested](https://furkangozukara.com/guides/image-to-3d-model-ai-local/): Turn one photo into a 3D model on your own GPU: Pixal3D vs TRELLIS.2 in ComfyUI and our Hi3DGen app, tested with times, VRAM, print fixes and texturing.
+- [Image to 3D Generation Apps](https://furkangozukara.com/topics/image-to-3d/): Generate 3D meshes from images: TRELLIS, TRELLIS 2, Hi3DGen, Hunyuan3D, TripoSR, TripoSF and SAM 3D Objects, with installers and tutorials.
+
+## 🧩 Related SECourses apps and posts
+
+- **[TRELLIS 2 App: Image to 3D Mesh & Texture With UniRig Auto Rigging](https://www.patreon.com/posts/147686623)**: Microsoft TRELLIS 2 premium app generates top quality 3D models with mesh and texture from images, with libraries precompiled for RTX 1000 to 5000 series GPUs. ([guide](https://furkangozukara.com/apps/trellis-2-app-image-to-3d-mesh-texture-with-unirig-auto-rigging/))
+- **[TRELLIS Image to 3D: 1-Click Installers With Multi-Image Input](https://www.patreon.com/posts/117470976)**: TRELLIS V10 turns one image or 2 to 4 views of an object into a textured GLB mesh, a Gaussian splat PLY and an MP4 turntable preview, with low VRAM presets. ([guide](https://furkangozukara.com/apps/trellis-image-to-3d-1-click-installers-with-multi-image-input/))
+- **[SAM 3D Objects Gradio App: 1-Click Image to 3D for Windows & Cloud](https://www.patreon.com/posts/144931360)**: Meta SAM 3D Objects Gradio app reconstructs full 3D shape, texture and layout from one image; a 30 MP image takes under 1 minute on RTX 5090. ([guide](https://furkangozukara.com/apps/sam-3d-objects-gradio-app-1-click-image-to-3d-for-windows-cloud/))
+
+## ❓ Questions and answers
+
+**How do I install Hunyuan3D-1 on Windows?**
+
+The [Hunyuan3D-1 post on Patreon](https://www.patreon.com/posts/115412205) has automatic installers for Windows, RunPod and Massed Compute.
+
+**How much VRAM does Hunyuan3D-1 need?**
+
+Our app needs a GPU with at least 24 GB of VRAM on your PC. On the cloud we recommend 48 GB cards.
+
+**Which image to 3D app is newer?**
+
+The [TRELLIS 2 app](https://www.patreon.com/posts/147686623) is our maintained one, with textures and automatic rigging.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <!-- ## **Hunyuan3D-1.0** -->
 
 <p align="center">
