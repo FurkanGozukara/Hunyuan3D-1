@@ -1,3 +1,17 @@
+SECourses notice
+==============================================================================
+
+This repository is made to be only used by SECourses Patreon members.
+It must be used together with the related Patreon post:
+https://www.patreon.com/posts/115412205
+
+For any other use, ask me first through the About page of furkangozukara.com:
+https://furkangozukara.com/about/
+
+Original project: https://github.com/Tencent-Hunyuan/Hunyuan3D-1 (original text kept below unchanged).
+
+==============================================================================
+
 TENCENT HUNYUAN NON-COMMERCIAL LICENSE AGREEMENT
 Tencent Hunyuan3D Release Date: 2024.11.5
 By clicking to agree or by using, reproducing, modifying, distributing, performing or displaying any portion or element of the Tencent Hunyuan Works, including via any Hosted Service, You will be deemed to have recognized and accepted the content of this Agreement, which is effective immediately.
